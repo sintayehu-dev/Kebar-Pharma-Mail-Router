@@ -1,0 +1,22 @@
+{
+  "company_name": "Kebar Wholesale Pharmacy Company",
+  "title": "Kebar Pharma Mail Router",
+  "description": "Enter an email text to classify it and see where it should be forwarded.",
+  "model_path": "./mail_classifier_model",
+  "label_encoder_path": "label_encoder.pkl",
+  "max_length": 128,
+  "default_email": "general@company.com",
+  "port": 8000,
+  "routing_map": {
+    "Medical Insurance": "medical@company.com",
+    "IT Support": "it@company.com",
+    "Leave Request": "hr-leave@company.com",
+    "Payroll": "payroll@company.com",
+    "HSE Report": "hse@company.com",
+    "Operations": "operations@company.com",
+    "Maintenance": "maintenance@company.com",
+    "Training": "training@company.com",
+    "Logistics": "logistics@company.com",
+    "HR Request": "hr@company.com"
+  }
+}

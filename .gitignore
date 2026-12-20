@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+# model weights (large) - keep out of git
+mail_classifier_model/
+*.safetensors
+*.bin
+# stale duplicate of main.py
+main.py.py
